@@ -309,35 +309,40 @@ export const dataQues = [
     ],
   },
   {
-    //3 baruvip1
+    //3 baruvip2
     id: 33,
     question:
-      "Semua mahasiswa Jurusan Matematika harus lulus ujian kalkulus untuk mendapatkan gelar sarjana.\nTidak satupun mahasiswa Jurusan Matematika yang gagal lulus ujian kalkulus.\nKesimpulan dari kedua pernyataan tersebut adalah...",
+      'Pernyataan "Jika laut pasang maka tiang dermaga tenggelam" ekuivalen dengan ...',
     options: [
-      "Semua mahasiswa Jurusan Matematika tidak lulus ujian kalkulus",
-      "Tidak satupun mahasiswa Jurusan Matematika mendapat gelar sarjana",
-      "Semua mahasiswa Jurusan Matematika lulus ujian kalkulus",
-      "Semua mahasiswa Jurusan Matematika mendapat gelar sarjana",
+      "Jika laut pasang maka tiang dermaga tidak tenggelam",
+      "Jika laut tidak pasang maka tiang dermaga tenggelam",
+      "Jika laut tidak pasang maka tiang dermaga tidak tenggelam",
+      "Jika  tiang dermaga tidak tenggelam maka laut tidak pasang",
     ],
   },
   {
-    //0 baruvip1
+    //0 baruvip2
     id: 34,
     question:
-      "Pernikahan usia dini memiliki beberapa dampak negatif.\nSemakin tinggi pengetahuan perempuan tentang  dampak negatif dari pernikahan dini, sikap terhadap pernikahan usia dini semakin negatif.\nKetika seorang perempuan memiliki sikap negatif terhadap pernikahan usia dini, kemungkinan ia tidak adan melakukan pernikahan dini.\nTia mengetahui bahwa pernikahan usia dini memiliki dampak negatif.",
+      "Diberikan pernyataan-pernyataan sebagai berikut:\n1. Jika penguasaan matematika rendah maka sulit untuk mengusai IPA.\n2.IPA tidak sulit dikuasai atau IPTEK tidak berkembang.\n3. Jika IPTEK tidak berkembang maka negara akan semakin tertinggal.\n Dari ketiga pernyataan di atas, dapat disimpulkan ...",
     options: [
-      "Kemungkinan Tia tidak akan melakukan pernikahan dini",
-      "Pernikahan dini tidak akan dilakukan oleh setiap perempuan",
-      "Tia cukup setuju bahwa pernikahan dini memiliki dampak negatif",
-      "Pernikahan dini biasanya membawa dampak negatif dikemudian hari",
+      "Jika penguasaan matematika rendah maka negara akan semakin tertinggal",
+      "Jika penguasaan matematika rendah maka IPTEK berkembang",
+      "IPTEK dan IPA berkembang",
+      "Sulit untuk memajukan negara",
     ],
   },
   {
-    //3 baruvip1
+    //0 baruvip2
     id: 35,
     question:
-      "Saya selalu menyisihkan 10% gaji saya untuk investasi dan 30% untuk tabungan. Selanjutnya 40% digunakan untuk konsumsi, 10% untuk amal dan sisanya dimasukkan dalam rekening dana darurat. Setelah 2 tahun, dana yang terkumpul di rekening darurat saya adalah 48 juta rupiah. Dengan mengabaikan return yang saya dapat dari investasi dan tabungan serta pendapatan di luar gaji, berapakah total kekayaan saya setelah 5 tahun.",
-    options: ["120 juta", "360 juta", "489 juta", "600 juta"],
+      "Ibu Dina ingin membeli polis asuransi jiwa dengan premi termurah. Setelah meneliti puluhan perusahaan asuransi, terpililah lima asuransi yang kredibilitasnya cukup meyakinkan. Harga polis Asuransi Bahagia cukup murah, tetapi premi yang harus dibayar per bulanya lebih mahal dari  Asuransi Asal Slamet, meski tetap lebih murah dari Asuransi Seger Waras. Premi yang harus dibayar untuk Asuransi Ayem Tentrem tiap bulannya lebih murah dibandingkan dengan Asuransi Timbang Apes. Polis Asuransi mana yang cocok memenuhi kriteria Ibu Dina?",
+    options: [
+      "Asuransi Timbang Apes",
+      "Asuransi Asal Slamet",
+      "Asuransi Ayem Tentrem",
+      "Asuransi Seger Waras",
+    ],
   },
   {
     //1 baruvip1
@@ -414,40 +419,22 @@ export const dataQues = [
     ],
   },
   {
-    //0 baruvip1
+    //1 baruvip2
     id: 43,
-    question:
-      "Dalam menghadapi ancaman militer, TNI biasanya ditempatkan sebagai komponen utama dan didukung oleh kekuatan lain sebagai komponen cadangan dan pendukung. Komponen cadangan yang dimaksud adalah…",
-    options: [
-      "warga negara, sumber daya alam, sumber daya buatan, sarana dan prasarana",
-      "penduduk, wilayah, pemerintahan, dan pengakuan dari negara lain",
-      "sumber daya alam, sumber daya manusia, dan sumber daya buatan",
-      "penduduk, wilayah, dan pemerintah yang berdaulat",
-    ],
+    question: "51% dari 576% dari 22/576 = ...",
+    options: ["0,0221", "0,1122", "1,2452", "4,2248"],
   },
   {
-    //2 baruvip1
+    //3 baruvip2
     id: 44,
-    question:
-      "Teks pembukaan UUD 1945 terdiri atas empat alinea yang memiliki makna tersendiri. Salah satu makna yang terkandung dalam alinea kedua adalah...",
-    options: [
-      "Keteguhan bangsa Indonesia dalam membela kemerdekaan melawan penjajah dalam segala bentuk",
-      "Keinginan yang didambakan oleh segenap bangsa Indonesia terhadap suatu kehidupan yang berkesinambungan antara kehidupan material dan spiritual, dan kehidupan di dunia dan akhirat",
-      "Cita-cita besar bangsa Indonesia yaitu untuk menjadi bangsa yang merdeka, bersatu, berdaulat, adil dan makmur",
-      "Melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia",
-    ],
+    question: "(6 x 31)² - (201 - 14)² = ...",
+    options: ["373", "186", "36", "-373"],
   },
   {
-    //1 baruvip1
+    //3 baruvip2
     id: 45,
-    question:
-      "Setelah Indonesia memproklamasikan kemerdekaannya pada tanggal 17 Agustus 1945, tugas penting Panitia Persiapan Kemerdekaan Indonesia (PPKI) adalah menyelesaikan dan mengesahakan Undang-Undang Dasar 1945. Mengapa penyelesaian ini menjadi langkah yang sangat mendesak bagi bangsa Indonesia?",
-    options: [
-      "Untuk membuktikan bahwa bangsa Indonesia telah memiliki landasan hukum yang sah sebagai negara merdeka",
-      "Sebagai kelanjutan dari tugas BPUPKI untuk menyusun dasar negara yang sesua dengan cita-cita kemerdekaan",
-      "Agar PPKI dapat mengesahkan struktur pemerintahan dan melanjutkan tugasnya sebagai lembaga negara",
-      "Sebagai wujud tenggung jawab tokoh-tokoh PPKI dalam meresmikan kemerdekaan Indonesi",
-    ],
+    question: "Manakah nila berikut yang terbesar?",
+    options: ["1/3 dari 24", "2/7 dari 28", "1/9 dari 72", "2/3 dari 15"],
   },
   {
     //3 baruvip1
@@ -486,100 +473,59 @@ export const dataQues = [
     ],
   },
   {
-    //3 baruvip1
+    //0 baruvip2
     id: 49,
-    question:
-      "Warga negara Indonesia yang terlibat aktif dalam perannya di Negara Kesatuan Republik Indonesia memiliki perlindungan dan penjaminan atas diri dan lingkunganya. Dibawah ini manakah yang menjelaskan secara tepat mengenai hubungan antara asas kewarganegaraan dan kepastian hukum di suatu negara adalah ….",
-    options: [
-      "Asas kewarganegaraan menjamin bahwa setiap orang di negara tersebut memiliki hak yang sama",
-      "Asas kewarganegaraan menjamin bahwa setiap warga negara mendapat hak atas tempat tinggal di negara bersangkutan",
-      "Asas kewarganegaraan menjamin bahwa setiap orang di negara tersebut bebas untuk berpendapat dan berkumpul",
-      "Asas kewarganegaraan menjamin bahwa hak dan kewajiban warga negara ditetapkan secara jelas dan pasti",
-    ],
+    question: "2, 9, 6, 12, ..., 18, 20, 27, 30, ...",
+    options: ["12, 39", "15, 36", "15, 39", "12, 36"],
   },
   {
-    //2 baruvip1
+    //3 baruvip2
     id: 50,
     question:
-      "Seorang kepala dinas mengetahui bahwa anaknya mengikuti seleksi pegawai non-PNS di instansi yang dipimpinnya. Hasil ujian anaknya berada di batas kelulusan. Tindakan yang mencerminkan integritas tinggi adalah...",
-    options: [
-      "Membiarkan proses seleksi berjalan alami tanpa melakukan intervensi apa pun.",
-      "Meminta panitia seleksi meluluskan anaknya demi menjaga nama baik keluarga.",
-      "Mengundurkan diri dari kepanitiaan penentu kelulusan untuk menghindari konflik kepentingan.",
-      "Membatalkan proses seleksi tersebut untuk menjaga asas netralitas instansi pemerintah.",
-    ],
+      "Jika a sembarang bilangan real dan x = 5a² + 20 dan y = a² + 50 maka ...",
+    options: ["x > y", "x = y", "x < y", "x dan y tidak bisa ditentukan"],
   },
   {
-    //3 baruvip1
+    //0 baruvip2
     id: 51,
     question:
-      "Baharuddin Lopa dikenal sebagai jaksa yang menolak fasilitas berlebih dan mengembalikan bensin dinas saat digunakan untuk kepentingan pribadi. Nilai utama integritas KPK yang paling menonjol dari keteladanan beliau adalah...",
-    options: [
-      "Keberanian dalam menegakkan hukum tanpa pandang bulu di masyarakat.",
-      "Kemandirian dalam menjalankan tugas tanpa bergantung pada bantuan orang lain.",
-      "Tanggung jawab penuh atas keselamatan seluruh anggota keluarga dan kerabat.",
-      "Kesederhanaan hidup dan keadilan dalam memisahkan hak pribadi dengan hak negara.",
-    ],
+      "Jika x = jumlah bilangan genap antara 1 sampai dengan 30 dan y = jumlah bilangan ganjil antara 1 sampai dengan 30, maka ...",
+    options: ["x > y", "x = y", "x < y", "x dan y tidak bisa ditentukan"],
   },
   {
-    //0 baruvip1
+    //1 baruvip2
     id: 52,
     question:
-      "Seorang warga negara mengajukan tuntutan hukum ke Mahkamah Konstitusi karena merasa hak mendapatkan pendidikan yang layak terhambat akibat tidak meratanya fasilitas sekolah. Hak konstitusional warga negara ini dijamin dalam UUD NRI 1945 pasal... ",
-    options: [
-      "Pasal 31 ayat (1) ",
-      "Pasal 27 ayat (2)",
-      "Pasal 28D ayat (1)",
-      "Pasal 29 ayat (2) ",
-    ],
+      "Seorang petani membeli beberapa ekor sapi dengan harga Rp 45.000.000,00, kemudian dijual kembali dengan harga Rp 52.000.000,00. Petani tersebut mendapatkan untung Rp 700.000,00 per ekor. Berapa ekor sapi yang dibeli dan dijualnya itu?",
+    options: ["8", "10", "11", "12"],
   },
   {
-    //2 baruvip1
+    //2 baruvip2
     id: 53,
     question:
-      "Di media sosial, marak penyebaran berita bohong (hoaks) yang bernuansa SARA dan berpotensi memecah belah bangsa. Sikap nasionalisme pengguna media sosial yang cerdas untuk mengantisipasi ancaman disintegrasi tersebut adalah...",
-    options: [
-      "Membagikan ulang berita tersebut agar masyarakat waspada terhadap potensi konflik sosial di daerahnya.",
-      "Membalas pengirim hoaks dengan komentar kasar untuk menunjukkan rasa cinta tanah air yang kuat.",
-      "Melakukan verifikasi kebenaran informasi sebelum membagikannya demi menjaga persatuan dan kesatuan nasional.",
-      "Melaporkan seluruh pengirim opini yang berbeda pendapat langsung ke aparat kepolisian terdekat.",
-    ],
+      "Seorang bersepeda motor dengan kecepatan tetap menempuh jarak 20 km dalam waktu 30 menit. Berapa jam waktu yang diperlukan untuk menempuh jarak 140 km?",
+    options: ["2,5", "3", "3,5", "4,2"],
   },
   {
-    //1 baruvip1
+    //1 baruvip2
     id: 54,
     question:
-      "Pelaksanaan musyawarah yang hanya menguntungkan kelompok tertentu tanpa mempertimbangkan kepentingan bersama menunjukan bahwa nilai sila ke-4 belum sejalan dengan sila ke-5. Akibat dari kondisi tersebut ialah...",
-    options: [
-      "Maryarkat menjadi terbiasa mengalah demi menjaga ketertiban, meskipun keputusan tidak adil",
-      "Timbul rasa tidak percaya dan ketimpangan sosial karena keputusan tidak berpihak pada seluruh rakyat",
-      "Warga enggan berpartisipasi karena beranggapan hasi musyawarah pasti sudah ditentukan",
-      "Sebagaian masyarakat mulai bersikap acuh terhadap hasil keputusan karena merasa tidak dianggap",
-    ],
+      "Satu tim yang terdiri atas 16 orang dapat menyelesaikan sebuah pekerjaan dalam 9 hari, Bila 4 orang dari tim tersebut tidak dapat bekerja karena sakit, maka berapa persen penambahan hari untuk menyelesaikan pekerjaan tersebut?",
+    options: ["12,5%", "33,33%", "45%", "60,5%"],
   },
   {
-    //0 baruvip1
+    //0 baruvip2
     id: 55,
     question:
-      "Sebagai pandangan hidup bangsa, nilai Ketuhanan dalam pancasila berperan membentuk moral warga negara. Dalam kehidupan masyarakat yang majemuk, sikap yang paling tepat mencerminkan nilai tersebut adalah...",
-    options: [
-      "Menjadikan nilai agama sebagai pedoman dalam bersikap sekaligus menghormati perbedaan keyakinan.",
-      "Mengutamakan persatuan umat beragama dengan meyakini semua ajaran memiliki kebenaran yang sama",
-      "Mendorong penerapan nilai agama dalam setiap kegiatan masyarakat agar moral tetap terjaga",
-      "Menjaga keharmonisan sosial dengan tidak menonjolkan perbedaan keyakinan di lingkungan kerja",
-    ],
+      "Segitiga ABC sama kaki, yaitu AB = AC. Segitigaa tersebut memiliki keliling 32. Jika panjang garis tinggi dari A adalah 8 maka panjang AC adalah ...",
+    options: ["10", "11,33", "12,5", "14,2"],
   },
   {
-    //2 baruvip1
+    //1 baruvip2
     id: 56,
     question:
-      "Pasal 28I ayat (2) UUD NRI Tahun 1945 menegaskan bahwa setiap warga negara berhak bebas dari perlakuan diskriminatif atas dasar apa pun. Sikap yang mencerminkan pengamalan hak tersebut adalah, kecuali...",
-    options: [
-      "Menghargai setiap perbedaan dan memperlakukan semua warga secara setara",
-      "Memberikan kesempatan yang sama kepada semua orang tanpa membedakan latar belakang",
-      "Menjaga keharmonisan dengan memperlakukan setiap kelompok secara proposional",
-      "Bersikap terbuka dan menghormati kebergaman pandangan dalam masyarakat",
-    ],
+      "Yono bersepeda ke sekolah dengan kecepatan 20 km/jam. Ternyata bekal Yono tertinggal sehingga Ibu Yono harus mengantarkan bekal tersebut. Jika Ibu Yono berangkat 10 menit kemudian mengendarai sepedah motor dengan kecepatan 30 km/jam, setelah berapa kilometer Ibu Yono menyusul Yono?",
+    options: ["5 km", "10 km", "15 km", "20 km"],
   },
   {
     //2 baruvip1
@@ -690,63 +636,63 @@ export const dataQues = [
     ],
   },
   {
-    //2 baruvip1
+    //2 baruvip2
     id: 66,
     question:
-      "Sebuah instansi akan memulai rapta yang dihadiri pegawai dari berbagai agama dan kepercayaan. Sebagaian peserta mengusulkan agar seluruh pegaawai mengikuti doa menurut agama mayoritas. Pemimimpin instansi ingin menjaga suasana religius sekaligus menghormati hak setiap pegawai. Kebijakan yang paling sesuai dengan makna kepercayaan dan ketakwaan kepada Tuhan Yang Maha Esa adalah...",
+      "Saya sedang berkonsentrasi untuk melayani customer, tiba-tiba saya mendengar seseorang dari tempat antrean menelpon dengan suara sangat keras yang cukup mengganggu saya dan beberapa orang yang antre di sekelilingnya. Saya akan ...",
     options: [
-      "Mewajibkan seluruh pegawai mengiikuti doa menurut agama mayoritas agar suasana rapat lebih kidmat.",
-      "Menetapkan pelaksanaan doa secara bergantian, tetapi seluruh pegawai tetap wajib mengikuti setiap doa yang dipimpin oleh agama lain",
-      "Menyediakan kesempatan bagi setiap pegawai untuk berdoa menurut  agama atau kepercayaan masing-masing tanpa paksaan",
-      "Menghapus selurunh bentuk doa dalam kegiatan instansi agar tidak muncul perbedaan diantara pegawai",
+      "Menegur dan memintanya untuk meneruskan menelpone di luar ruangan",
+      "Memberikan kode kepada scurity untuk menegur dan mengingatkannya",
+      "Menegur dan memintanya untuk memelankan suaranya saat menelphone",
+      "Tetap berusaha fokus melakukan pelayanan seolah tidak terjadi apa-apa",
     ],
   },
   {
-    //3 baruvip1
+    //1 baruvip2
     id: 67,
     question:
-      "Panitia pentas seni sekolah mewajibkan seluruh anggota membeli seragam khusus. Seorang anggota menyampaikan secara pribadi bahwa keluarganya sedang mengalami kesulitan ekonomi sehingga belum mampu membelinya. Panitia tetap ingin menjaga kekompakan tanpa mempermalukan anggota tersebut. Sikap yang paling mencerminkan pengamalan sila kedua Pancasiala adalah...",
+      "Kantor kami bekerja menggunakan sistem shift untuk melaksanakan pelayanan. Suatu hari teman saya terlambat datang saat jam kerja saya sudah habis, padahal  pelanggan yang mengantre untuk mendapatkan pelayanan banyak. Yang saya lakukan adalah...",
     options: [
-      "Tetap mewajibkan seragam yang sama agar seluruh anggota memperoleh perlakuan yang setara",
-      "Meminta angggota tersebut tidak ikut tampil agar penampilan panitia tetap seragam dan profesional",
-      "Mengumumkan kondisi anggota tersebut kepada seluruh anggota  panitia agar mendapatkan bantuan dari anggotanya",
-      "Mencari solusi bersama secara tertutup agar ia tetap dapat berpartisipasi tanpa merasa direndahkan",
+      "Menggantikannya sampai di datang dan saya akan memarahinya karena datang terlambat",
+      "Tetap melaksanakan pelayanan kerena pelayanan tidak boleh berhenti",
+      "Melaporkan situsi kepada atasan dan meminta petunjuk",
+      "Meminta teman yang sedang tidak melaksanakan pelayanan untuk menggantikan teman saya sampai dia datang",
     ],
   },
   {
-    //0 baruvip1
+    //0 baruvip2
     id: 68,
     question:
-      "Pasal 33 ayat (3) UUD 1945 menyatakan bahwa bumi, air, dan kekayaan alam yang terkandung didalamnya dikuasai oleh negara dan digunakan untuk sebesar-besarnya kemakmuran rakyat. Bagaimana penerapan pasal ini mendukung keadilan sosial di era sekarang?",
+      "Saat sedang melakukan pelayanan, tiba-tiba customer yang sedang saya layani mengatakan bahwa pelayanan saya kurang ramah dan menyenangkan. Padahal saya merasa sudah melakukan pelayanan yang sesuai standart pelayanan dan berusaha seramah mungkin. Saya akan ...",
     options: [
-      "Pemerintah mengelola sumber daya alam dengan transparant dan adil",
-      "Pemerintah memberikan subsidi bahan bakar untuk menjaga harga tetap terjangkau",
-      "Pemerintah menjamin setiap warga negara memiliki akses internet yang memadai",
-      "Pemerintah menyediakan layanan kesehatan gratis bagi semua warga negara",
+      "Menerima masukannya dan berusaha melayaninya lebih baik lagi",
+      "Menerima masukannya dan berusaha mempercepat proses pelayanannya",
+      "Memintanya untuk memasukkan keluhannya dalam kotak saran resmi untuk perbaikan instansi kami",
+      "Menanyakan kepadanya bagian mana dari pelayanan saya yang dirasa kurang olehnya",
     ],
   },
   {
-    //2 baruvip1
+    //3 baruvip2
     id: 69,
     question:
-      "Di era modern saat ini, apa hambatan utama yang dihadapi generasi muda dalam mewujudkan nasionalisme seperti zaman Sumpah Pemuda dahulu?",
+      "Teman-teman sekampus Anda merencanakan untuk berkumpul lagi dan mengadakan reuni di kota tempat menntutu ilmu dulu. Acara yang diagendakan adalah makan malam bersama yang melibatkan semua alumni dan keluarga. Anda yang kebetulan berdomisili di kota tersebut dipercaya untuk memilihkan restoran untuk acra tersebut. Yang anda lakukan adalah ...",
     options: [
-      "Teknologi yang berkembang pesat membuat generasi muda lebih individualis dan kurang peduli pada isu-isu nasional",
-      "Perpecahan sentris antar daerah yang menyebabkan sulitnya membangun rasa persatuan dan kesatuan",
-      "Kurangnya kesadaran akan nilai-nilai nasionalisme di kalangan generasi muda karena pengaruh budaya asing",
-      "Dominasi konten hiburan dimedia sosial yang mengalihkan perhatian dari isu-isu kebangsaan",
+      "Memilih restoran dengan harga terjangkau agar seluruh peserta acara mampu dan tidak merasa keberatan dengan biaya yang harus dikeluarkan",
+      "Memilih restoran yang sangat istimewa bik dari harga dan kualitas pelayanan sehingga akan menjadi pengalaman makan yang sangat berkesan",
+      "Memilih restoran yang terkenal bersih dan memiliki menu enak mengingat mungkin ada yang membawa anak kecil",
+      "Memilih restoran yang mudah dijangkau, dan memiliki lokasi yang nyaman untuk berkumpul",
     ],
   },
   {
-    //1 baruvip1
+    //1 baruvip2
     id: 70,
     question:
-      "Ketika dua suku sedang berdialog mengenai perbedaan budaya, tindakan yang paling tepat untuk menjaga persatuan NKRI adalah...",
+      "Risma adalah seorang penjual daging di Pasar Manis yang dikenal memiliki banyak pelanggan karena selalu memberikan pelayananan yang ramah dan cepat. Suatu hari, Risma mendapat kompalain dari pelanggan yang mendapati daging tidak sesuai pesanannya dan baru diketahui setelah daging tersebut dimasak. Yang dilakukan Risma adalah ...",
     options: [
-      "Mengutamakan musyawarah demi tercapainya kesepahaman bersama",
-      "Saling menghargai dan menerima perbedaan budaya yang ada",
-      "Tidak mempermasalahkan perbedaan karena semua warga negara memiliki kedudukan yang sama",
-      "Mengedepankan toleransi agar hubungan antar suku tetap harmonis",
+      "Meminta maaf dan akan memberikan daging sesuai pesanan dengan setengah harga",
+      "Meminta maaf dan segera memberikan daging sesuai pesanan dan menganggap daging yang sebelumnya adalah bonus",
+      "Menerima komplain dan berjanji akan berusaha tidak melakukannya lagi",
+      "Menerima komplain dan berjanji akan memberikan potongan harga pada pembelian berikutnya",
     ],
   },
   {
